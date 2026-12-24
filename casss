@@ -1,0 +1,4 @@
+<kfl-embed
+  agent-id="agent_c6e0d1dc709a46b0a9374eb4bec1c152"
+  preview-image="https://storage-public.keyframelabs.com/personas/1d50c533-60fa-468d-b9b9-29275f38c1c4/cover.jpg"></kfl-embed>
+<script type="module" src="https://unpkg.com/@keyframelabs/elements/dist/kfl-embed.js"></script>
